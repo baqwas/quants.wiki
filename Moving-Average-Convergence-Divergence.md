@@ -8,8 +8,8 @@ The MACD panel typically shows three elements:
 ### Interpretation: The Crossover (Your Signal) 
 Your script's core logic is based on the relationship between the MACD Line and the Signal Line. 
 
-| Scenario | Indicator Action | Price Implication | Signal Generated (Your Script) | 
-|----------|------------------|-------------------|--------------------------------| 
+| Scenario | Indicator Action | Price Implication | Signal Generated | 
+|----------|------------------|-------------------|------------------| 
 | **Bullish Crossover** | The MACD Line crosses _**above**_ the Signal Line. | Upward momentum is accelerating; a new uptrend or a rally in the current trend may be starting. | **MACD BULLISH** | 
 | **Bearish Crossover** | The MACD Line crosses _**below**_ the Signal Line. | Downward momentum is accelerating; a new downtrend or a sharp correction may be starting. | **MACD BEARISH** | 
 | **Neutral** | The lines are moving roughly parallel, or momentum is too weak for a clear cross. | No clear directional change in momentum. | **Neutral** | 
